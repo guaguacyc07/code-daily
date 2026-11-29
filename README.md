@@ -136,6 +136,8 @@
   - **[88. Maximum Product Subarray（乘积最大子数组）](java-code/java-hot100/88.%20Maximum%20Product%20Subarray.md)**
   - **[89. Partition Equal Subset Sum（分割等和子集）](java-code/java-hot100/89.%20Partition%20Equal%20Subset%20Sum.md)**
   - **[90. Longest Valid Parentheses（最长有效括号）](java-code/java-hot100/90.%20Longest%20Valid%20Parentheses.md)**
+- **多维动态规划**
+  - **[91. Unique Paths（不同路径）](java-code/java-hot100/91.%20Unique%20Paths.md)**
 - **技巧**
   - **[96. Single Number（只出现一次的数字）](java-code/java-hot100/96.%20Single%20Number.md)**
   - **[97. Majority Element（多数元素）](java-code/java-hot100/97.%20Majority%20Element.md)**
