@@ -140,6 +140,7 @@
   - **[91. Unique Paths（不同路径）](java-code/java-hot100/91.%20Unique%20Paths.md)**
   - **[92. Minimum Path Sum（最小路径和）](java-code/java-hot100/92.%20Minimum%20Path%20Sum.md)**
   - **[93. Longest Palindromic Substring（最长回文子串）](java-code/java-hot100/93.%20Longest%20Palindromic%20Substring.md)**
+  - **[94. Longest Common Subsequence（最长公共子序列）](java-code/java-hot100/94.%20Longest%20Common%20Subsequence.md)**
 - **技巧**
   - **[96. Single Number（只出现一次的数字）](java-code/java-hot100/96.%20Single%20Number.md)**
   - **[97. Majority Element（多数元素）](java-code/java-hot100/97.%20Majority%20Element.md)**
