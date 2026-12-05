@@ -147,6 +147,7 @@
   - **[97. Majority Element（多数元素）](java-code/java-hot100/97.%20Majority%20Element.md)**
   - **[98. Sort Colors（颜色分类）](java-code/java-hot100/98.%20Sort%20Colors.md)**
   - **[99. Next Permutation（下一个排列）](java-code/java-hot100/99.%20Next%20Permutation.md)**
+  - **[100. Find the Duplicate Number（寻找重复数）](java-code/java-hot100/100.%20Find%20the%20Duplicate%20Number.md)**
 
 ### 1.3 java-牛客
 
