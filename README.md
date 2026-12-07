@@ -177,6 +177,7 @@
 > 按 LeetCode 面试经典 150 题题单顺序，从上到下排列
 
 - **[1. Merge Sorted Array（合并两个有序数组）](java-code/java-面试经典150题/1.%20Merge%20Sorted%20Array.md)**
+- **[2. Remove Element（移除元素）](java-code/java-面试经典150题/2.%20Remove%20Element.md)**
 
 ---
 
