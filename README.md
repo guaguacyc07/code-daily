@@ -179,6 +179,7 @@
 - **[1. Merge Sorted Array（合并两个有序数组）](java-code/java-面试经典150题/1.%20Merge%20Sorted%20Array.md)**
 - **[2. Remove Element（移除元素）](java-code/java-面试经典150题/2.%20Remove%20Element.md)**
 - **[3. Remove Duplicates from Sorted Array（删除有序数组中的重复项）](java-code/java-面试经典150题/3.%20Remove%20Duplicates%20from%20Sorted%20Array.md)**
+- **[4. Remove Duplicates from Sorted Array II（删除有序数组中的重复项 II）](java-code/java-面试经典150题/4.%20Remove%20Duplicates%20from%20Sorted%20Array%20II.md)**
 
 ---
 
